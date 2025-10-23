@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="shortcut icon" type="x-icon" href="snpchat.png">
+    <title>Snapchat PasswordField</title>
+</head>
+<body bgcolor="yellow">
+<center>
+   <div>
+    
+    <center><h2>Create Account</h2></center>
+    Step 3 of 3<br>
+   <img src="snpchat.png"><br>
+   <p><h3>Set a password</h3></p>
+   <input type="Password" style="background-color: yellow;">
+
+   <input type="button" value="Continue" onclick="next()">
+   </div>
+    </center>
+   <style type="text/css">
+    div{
+        
+        width: 300px;
+        border: 1px solid black;
+        padding: 50px;
+        margin: 20px;
+        height: 570px;
+    }
+    img{
+        width: 100px;
+    }
+    h3{
+        padding-right: 170px;
+    }
+    input[type=password]{
+        border:none;
+        border-bottom: 2px solid black;
+        height: 30px;
+        width: 200px;
+        padding-right: 100px;
+
+    }
+    input[type=button]{
+        width: 300px;
+       padding: 12px 20px;
+       margin: 200px 0;
+       box-sizing: border-box;
+       border: none;
+       outline: none;
+       background-color: blue;    
+    }
+    h5{
+        padding-top:90px;
+    }
+   </style>
+       <script type="text/javascript">
+    function next(){
+        let url="last.html";
+        window.open(url);
+    }
+   </script>
+</body>
+</html>

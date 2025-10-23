@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="shortcut icon" type="x-icon" href="snpchat.png">
+	<title>Snapchat SignUp</title>
+</head>
+<body bgcolor="yellow">
+<center>
+   <div>
+	
+	<center><h2>Create Account</h2></center>
+	Step 1 of 3<br>
+   <img src="snpchat.png"><br>
+   <p><h3>First Name<h3></p>
+   <input type="Text" style="background-color: yellow;">
+   <p><h3>Last Name<h3></p>
+   <input type="Text" style="background-color: yellow;">
+   <h5>By tapping Continue, you acknoledge that you have read the <a href="https://values.snap.com/privacy/privacy-policy">Privacy Policy</a> and agree to the <a href="https://www.snap.com/en-US/terms">Term of Service</a></h5>
+   <input type="button" value="Continue" onclick="next()">
+   </div>
+   	</center>
+   <style type="text/css">
+   	div{
+   		
+   		width: 300px;
+   		border: 1px solid black;
+        padding: 50px;
+        margin: 20px;
+        height: 570px;
+   	}
+   	img{
+		width: 100px;
+	}
+	h3{
+		padding-right: 200px;
+	}
+	input[type=Text]{
+		border:none;
+		border-bottom: 2px solid black;
+		height: 30px;
+        width: 200px;
+        padding-right: 100px;
+
+	}
+	input[type=button]{
+    	width: 300px;
+       padding: 12px 20px;
+       margin: 1px 0;
+       box-sizing: border-box;
+       border: none;
+       outline: none;
+       background-color: blue;    
+    }
+    h5{
+    	padding-top:90px;
+    }
+   </style>
+   <script type="text/javascript">
+   	function next(){
+   		let url="Birth.html";
+   		window.open(url);
+   	}
+   </script>
+</body>
+</html>
